@@ -1,0 +1,53 @@
+body {
+	margin-top: 2em;
+	background-color: #1b1c1e;
+
+	width: 50%;
+	margin-left: 25%;
+	text-align: center;
+}
+
+::placeholder {
+	color: darkgrey;
+}
+
+input {
+	border-radius: 2px;
+	background: none;
+	border: 2px solid orange;
+
+	color: tomato;
+	font-size: 1em;
+}
+
+input:focus {
+	outline: tomato;
+	border-color: tomato;
+}
+
+
+input:-webkit-autofill {
+	-webkit-text-fill-color: azure !important;
+	-webkit-box-shadow: 0 0 0 2em #1c2023 inset !important;
+	caret-color: white;
+}
+
+input[type=text] {
+
+	width: 50%;
+
+	padding: 1.5em 1em;
+	margin-bottom: 1em;
+}
+
+input[type=submit] {
+	padding: 1em 2em;
+
+	color: white;
+	cursor: pointer;
+}
+
+input[type=submit]:hover {
+	outline: green;
+	border-color: green;
+}

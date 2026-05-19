@@ -1,0 +1,63 @@
+* {
+	margin: 0;
+}
+
+.recipe + .recipe {
+}
+
+.recipe {
+	padding-top: 1em;
+	padding-bottom: 1em;
+	border-bottom: 2px solid white;
+}
+
+#recipe_name {
+	font-size: 1.5rem;
+	font-weight: bold;
+	color: orange;
+}
+
+body {
+	background-color: #1b1c1e;
+
+	width: 50%;
+	margin-left: 25%;
+	text-align: center;
+}
+
+textarea {
+	resize: none;
+	background: none;
+	width: 100%;
+	color: tomato;
+	text-align: center;
+
+	border: 0;
+	font: inherit;
+}
+
+a:link, a:visited, a:active {
+	color: orange;	
+	text-decoration: none;
+	font-size: 3rem;
+}
+
+h1 {
+	margin-top: 1em;
+	color: orange;
+}
+
+h3 {
+	color: SlateBlue;
+
+	margin-bottom: .5em;
+}
+
+input[type=submit] {
+	background: none;
+	color: orange;
+	border: 1px solid orange;
+	border-radius: 2px;
+
+	padding: .5em 1em;
+}

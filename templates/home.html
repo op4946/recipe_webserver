@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+
+	<head>
+
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="/static/home.css">
+
+		<title>A Recipe Website</title>
+
+	</head>
+
+	<body>
+
+
+		{{ range $i, $name := .Name }}
+		<div class="recipe">
+			<textarea id="recipe_name" name="name" form="{{ $name }}_form">{{ $name }}</textarea>
+
+			<h3>Ingredients</h3>
+			<textarea name="ingredients" form="{{ $name }}_form">{{ index $.Ingredients $i }}</textarea>
+
+			<h3>Description</h3>
+			<textarea name="description" form="{{ $name }}_form">{{ index $.Description $i }}</textarea>
+
+			<form action="/edit_recipe" method="POST" id="{{ $name }}_form">
+				<input type="hidden" name="id" value="{{ len (printf "a%*s" $i "") }}">
+				<input value="Update" type="submit">
+			</form>
+		</div>
+
+		{{ else }}
+		<h1>No recipes yet</h1>
+		{{ end }}
+
+		<a href="/add_recipe">+</a>
+
+	</body>
+
+</html>
